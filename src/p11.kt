@@ -9,6 +9,10 @@ fun main() {
     var p:Long=24012011247
     var q:Short=-27
     var r:Byte=32
+    val co=60
+    j=30
+
+    println("i=$i")
     println("i="+i)
     println("j="+j)
     println("k="+k)
@@ -19,5 +23,6 @@ fun main() {
     println("p="+p)
     println("q="+q)
     println("r="+r)
+    println("co="+co)
     println("Hello, world!!!")
 }
